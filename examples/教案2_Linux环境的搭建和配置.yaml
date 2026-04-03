@@ -1,0 +1,121 @@
+# 教学方案 - 教案2
+# 授课内容：Linux环境的搭建和配置
+
+# ==================== 基本信息 ====================
+lesson_number: "2"
+sequence_number: "02"
+class_hours: "2"
+location: "实训室创新楼302"
+topic: "Linux环境的搭建和配置"
+
+# ==================== 教学目标 ====================
+teaching_objectives:
+  knowledge:
+    - "了解虚拟机的概念、原理和常用虚拟机软件"
+    - "掌握VMware/VirtualBox虚拟机的基本操作"
+    - "掌握Linux操作系统的安装过程和分区方案"
+    - "了解Linux的启动流程和运行级别"
+    - "掌握Linux图形界面和命令行界面的基本操作"
+    - "掌握Linux系统的登录和注销方法"
+  ability:
+    - "能够使用虚拟机软件创建和配置虚拟机"
+    - "能够独立完成Linux操作系统的安装"
+    - "能够进行Linux系统的基本配置（网络、时区等）"
+    - "能够在图形界面和命令行界面之间切换"
+    - "能够正确登录和注销Linux系统"
+  literacy:
+    - "培养学生动手实践的能力和探索精神"
+    - "通过独立安装系统，增强学生的自信心和成就感"
+    - "培养学生认真细致的操作习惯"
+    - "理解实践在技术学习中的重要性"
+
+# ==================== 教学重点 ====================
+teaching_key_points:
+  content:
+    - "Linux系统安装：重点掌握安装过程中的关键步骤，包括分区方案设计和基本配置"
+    - "命令行界面操作：掌握终端的打开方式和基本命令行操作"
+  solutions:
+    - "通过教师演示和学生同步操作的方式进行安装教学"
+    - "提供详细的安装步骤文档供学生参考"
+
+# ==================== 教学难点 ====================
+teaching_difficulties:
+  difficulty_1:
+    description: "Linux磁盘分区方案的理解和设计"
+    solution: "通过图示讲解Linux分区概念（/、/boot、/home、swap）；推荐适合学习的标准分区方案；对比Windows分区方式帮助理解"
+  difficulty_2:
+    description: "虚拟机网络配置的理解"
+    solution: "图示讲解NAT、桥接、仅主机三种网络模式的区别和适用场景；实际演示不同网络模式的配置效果"
+
+# ==================== 教学过程 ====================
+teaching_process:
+  pre_class:
+    name: "课前导学"
+    content: "安装虚拟机软件；下载Linux安装镜像"
+    teacher_activities: "提供虚拟机软件和Linux镜像下载链接；发布安装指南文档；确认学生电脑硬件满足要求"
+    student_activities: "安装VMware或VirtualBox；下载CentOS/Ubuntu镜像文件；确认电脑满足虚拟化要求"
+    design_intent: "提前完成软件准备工作，为课堂安装实践节省时间"
+
+  in_class:
+    session_1:
+      name: "课程导入"
+      duration: "10min"
+      content: "虚拟机概念介绍；虚拟化技术的意义；学习环境说明"
+      teacher_activities: "讲解虚拟机的概念和工作原理；介绍常用虚拟机软件（VMware、VirtualBox、Hyper-V）；说明本课程使用的学习环境"
+      student_activities: "理解虚拟机的概念和优势；确认虚拟机软件已正确安装"
+      design_intent: "让学生理解虚拟化技术，为后续安装操作打好基础"
+    session_2:
+      name: "实践操作——创建虚拟机"
+      duration: "20min"
+      content: "创建新虚拟机；配置虚拟机参数（CPU、内存、硬盘、网络）；挂载Linux安装镜像"
+      teacher_activities: "演示创建虚拟机的完整过程；讲解各配置参数的含义和推荐值；指导网络模式的选择；巡回检查学生操作"
+      student_activities: "跟随教师创建虚拟机；配置虚拟机硬件参数；挂载Linux安装镜像"
+      design_intent: "通过同步操作确保每位学生都能正确创建虚拟机"
+    session_3:
+      name: "实践操作——安装Linux系统"
+      duration: "35min"
+      content: "启动Linux安装程序；选择安装语言和时区；磁盘分区配置；软件包选择；设置root密码和用户账号；完成安装并重启"
+      teacher_activities: "逐步演示Linux安装过程；重点讲解分区方案设计；指导软件包选择；提醒root密码设置的安全要求；巡回指导学生操作"
+      student_activities: "跟随教师完成Linux安装；按要求进行磁盘分区；设置root密码和普通用户；等待安装完成并重启"
+      design_intent: "通过实际安装操作，让学生掌握Linux系统安装的完整流程"
+    session_4:
+      name: "实践操作——系统初始配置"
+      duration: "15min"
+      content: "首次登录Linux系统；图形界面基本操作；打开终端；命令行界面介绍；基本命令尝试（pwd、ls、whoami）"
+      teacher_activities: "演示首次登录过程；介绍图形界面的基本操作；演示打开终端的多种方式；介绍命令行提示符的含义；演示几个基础命令"
+      student_activities: "登录Linux系统；熟悉图形界面操作；打开终端；尝试执行基本命令"
+      design_intent: "让学生完成从安装到使用的完整过程，建立初步的操作信心"
+    session_5:
+      name: "课堂总结"
+      duration: "10min"
+      content: "总结安装过程要点；常见问题解答；预告下节课内容"
+      teacher_activities: "回顾安装过程的关键步骤；解答学生遇到的问题；布置课后任务；预告文件操作命令学习"
+      student_activities: "回顾安装过程；提出遇到的问题；记录课后任务"
+      design_intent: "巩固安装知识，为命令行学习做好准备"
+
+  post_class:
+    name: "课后拓学"
+    content: "熟悉Linux图形界面操作；探索基本命令"
+    teacher_activities: "发布Linux基础命令预习资料；在线答疑解决安装问题"
+    student_activities: "熟悉Linux桌面环境操作；尝试更多基础命令；预习文件操作命令"
+    design_intent: "通过课后练习熟悉Linux操作环境"
+
+# ==================== 教学反思 ====================
+teaching_reflection:
+  effectiveness: "（分析教学目标是否达成，学生知识、能力、素养提升度等）"
+  improvement: ""
+
+# ==================== 可选字段 ====================
+resources:
+  - "PPT课件"
+  - "Linux安装步骤图文教程"
+  - "虚拟机配置参考表"
+  - "Linux安装镜像文件"
+  - "VMware/VirtualBox软件"
+homework:
+  - "确保Linux系统能够正常启动和登录"
+  - "在终端中练习pwd、ls、whoami命令"
+  - "探索Linux图形界面的基本功能"
+preview:
+  - "预习Linux目录结构"
+  - "预习ls、cd、pwd等基本命令"
